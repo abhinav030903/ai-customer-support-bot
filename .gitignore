@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+sql_app.db # If you used SQLite at any point
+.DS_Store # For macOS users
+venv/ # If you name your venv 'venv'
